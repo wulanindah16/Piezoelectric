@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartFoot GIS - Piezoelectric Jakarta</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+ 
+<body>
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="topbar fixed-top">
+    <div class="brand"> SmartFoot </div>
+    <nav class="tabs">
+      <button class="tab active" data-target="home">Home</button>
+      <button class="tab" data-target="maps">Maps</button>
+      <button class="tab" data-target="dashboard">Dashboard</button>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main>
+    <!-- HOME -->
+    <section id="home" class="pane" style="margin:0; padding:0; background:none;">
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" style="margin:0; padding:0;">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/piezo1.png" class="d-block w-100" alt="Energi Terbarukan">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Energi dari Langkah Kaki</h5>
+              <p>Setiap langkah dapat menjadi sumber energi bersih bagi kota.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/piezo1.png" class="d-block w-100" alt="Smart City">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Kota Pintar Berkelanjutan</h5>
+              <p>Piezoelectric mendukung sistem Smart City dengan energi mikro terbarukan.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/piezo1.png" class="d-block w-100" alt="Green Energy">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Ramah Lingkungan</h5>
+              <p>Energi yang bersih dan bebas emisi untuk masa depan Jakarta.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- tombol navigasi -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- === Section Tentang === -->
+    <section class="about-section">
+      <div class="about-container">
+        <div class="text-container">
+          <h2>Tentang</h2>
+          <p>
+            Teknologi piezoelectric merupakan inovasi yang memanfaatkan sifat material tertentu yang mampu menghasilkan
+            energi listrik ketika mengalami tekanan atau getaran mekanik. Prinsip ini diterapkan dalam sistem
+            <em>footstep energy harvesting</em>, di mana pijakan kaki pejalan kaki menghasilkan energi kinetik yang
+            diubah menjadi listrik.
+          </p>
+          <p>
+            Dengan menggunakan material piezoelectric dan mekanisme induksi elektromagnetik, teknologi ini menawarkan
+            solusi energi terbarukan yang efisien untuk lingkungan perkotaan dengan aktivitas tinggi. Energi yang
+            dihasilkan memang kecil per langkah, tetapi pada skala besar—seperti di stasiun, terminal, dan kawasan
+            publik—dapat memberikan kontribusi signifikan terhadap kebutuhan energi kota serta mendukung konsep
+            <strong>smart city</strong> yang ramah lingkungan.
+          </p>
+        </div>
+
+        <div class="image-container">
+          <img src="img/piezo1.png" alt="Teknologi Piezoelectric">
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-section container my-5">
+      <h3 class="text-center text-success mb-4">Dampak dan Manfaat Teknologi Ini</h3>
+    
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+              <h5 class="card-title text-success fw-bold">Energi Terbarukan</h5>
+              <p class="card-text">
+                Menyediakan energi terbarukan skala mikro untuk fasilitas publik dan area dengan mobilitas tinggi.
+              </p>
+            </div>
+          </div>
+        </div>
+    
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+              <h5 class="card-title text-success fw-bold">Ramah Lingkungan</h5>
+              <p class="card-text">
+                Mengurangi ketergantungan terhadap bahan bakar fosil dan menekan emisi karbon di perkotaan.
+              </p>
+            </div>
+          </div>
+        </div>
+    
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-body text-center">
+              <h5 class="card-title text-success fw-bold">Smart City</h5>
+              <p class="card-text">
+                Mendukung pengembangan kota pintar dan meningkatkan kesadaran masyarakat akan energi bersih.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>    
+
+    <canvas id="energyChart" class="my-4"></canvas>
+
+    <div class="text-center mt-4">
+      <a href="#maps" class="btn btn-success px-4 py-2 shadow-sm">Lihat Peta Lokasi</a>
+    </div>
+    </div>
+    </section>
+
+    <!-- MAPS -->
+    <section id="maps" class="pane">
+      <div class="container mt-5 pt-5">
+        <h2 class="mb-3 text-success">Peta Potensi Energi Piezoelectric</h2>
+        <p>
+          Berikut visualisasi lokasi fasilitas umum dan distribusi kepadatann penduduk di DKI Jakarta,
+          yang menjadi dasar perencanaan titik pemasangan piezoelectric.
+        </p>
+        <div id="map" class="map"></div>
+      </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="pane">
+      <div class="container mt-5 pt-5">
+        <h2 class="mb-3 text-success">Dashboard ArcGIS</h2>
+        <div class="dashboard-container">
+          <iframe src="https://www.arcgis.com/apps/dashboards/1e79120c02b74c9b927c731fb6b924cf" width="100%"
+            height="600" frameborder="0" allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 mt-4">
+    <small>© 2025 SmartFoot — Energi dari Langkahmu untuk Jakarta Hijau</small>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- App JS -->
+  <script src="js/app.js"></script>
+</body>
+
+</html>

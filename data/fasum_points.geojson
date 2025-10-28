@@ -1,0 +1,138 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Jatinegara",
+          "energi_kwh": 1100,
+          "unit_piezo": 280
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.87017869535374, -6.216341041964766]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Manggarai",
+          "energi_kwh": 1200,
+          "unit_piezo": 300
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.84957136100334, -6.210027203089155]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Tanah Abang",
+          "energi_kwh": 950,
+          "unit_piezo": 240
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.81089307317322, -6.185683679153027]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Pasar Senen",
+          "energi_kwh": 1050,
+          "unit_piezo": 260
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.84434756859653, -6.174664603702271]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Jakarta Kota",
+          "energi_kwh": 1300,
+          "unit_piezo": 320
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.81440790272663, -6.137734907336944]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Taman Ismail Marzuki",
+          "energi_kwh": 800,
+          "unit_piezo": 200
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.8385276698948, -6.190152147036254]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Blok M",
+          "energi_kwh": 1000,
+          "unit_piezo": 250
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.80065865729759, -6.244485770385347]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Palmerah",
+          "energi_kwh": 900,
+          "unit_piezo": 230
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.79739540254943, -6.207531651808083]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stasiun Gambir",
+          "energi_kwh": 1250,
+          "unit_piezo": 310
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.83056863768188, -6.176415762012183]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Taman Mini Indonesia Indah (TMII)",
+          "energi_kwh": 900,
+          "unit_piezo": 220
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.88990312419051, -6.301910625646884]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "nama_fasum": "Stadion Gelora Bung Karno (GBK)",
+          "energi_kwh": 1500,
+          "unit_piezo": 350
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [106.80291839774078, -6.21855124223746]
+        }
+      }
+    ]
+  }
+  

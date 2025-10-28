@@ -1,0 +1,36 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Jakarta Selatan", "populasi": 15311 },
+        "geometry": { "type": "Point", "coordinates": [106.807, -6.260] }
+      },
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Jakarta Timur", "populasi": 16628 },
+        "geometry": { "type": "Point", "coordinates": [106.900, -6.225] }
+      },
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Jakarta Pusat", "populasi": 21831 },
+        "geometry": { "type": "Point", "coordinates": [106.830, -6.180] }
+      },
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Jakarta Barat", "populasi": 19898 },
+        "geometry": { "type": "Point", "coordinates": [106.750, -6.170] }
+      },
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Jakarta Utara", "populasi": 12356 },
+        "geometry": { "type": "Point", "coordinates": [106.830, -6.120] }
+      },
+      {
+        "type": "Feature",
+        "properties": { "wilayah": "Kepulauan Seribu", "populasi": 2712 },
+        "geometry": { "type": "Point", "coordinates": [106.550, -5.750] }
+      }
+    ]
+  }
+  
